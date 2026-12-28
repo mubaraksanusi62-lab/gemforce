@@ -10,6 +10,7 @@ GEMFORCE has moved from repository setup into its initial skill-library authorin
 - [x] Skill catalog and activation guidance added.
 - [x] Phased delivery workflow and role handoff contract added.
 - [x] Initial benchmark plan documented.
+- [x] Skill structure validator, review checklist, and platform portability guide added.
 - [ ] Review all skill packages for consistency, completeness, and platform compatibility.
 - [ ] Run the benchmark scenarios and publish evidence.
 - [ ] Prepare the first reviewed release.
