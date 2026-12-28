@@ -1,22 +1,20 @@
 # Project Status
 
-GEMFORCE is in its repository-foundation phase.
+GEMFORCE has moved from repository setup into its initial skill-library authoring phase.
 
 ## Current state
-
 - [x] Public repository created.
-- [x] Project overview and contribution guidance added.
-- [x] Initial directory structure established.
-- [ ] Specialist skill packages imported and provenance-reviewed.
-- [ ] Agent role definitions documented.
-- [ ] Reusable workflows documented.
-- [ ] Benchmark suite created and executed.
-- [ ] First reviewed release prepared.
+- [x] Project overview, contribution guidance, security guidance, and issue templates added.
+- [x] Initial repository structure established.
+- [x] 19 specialist `SKILL.md` entry points authored directly in the repository.
+- [x] Skill catalog and activation guidance added.
+- [x] Phased delivery workflow and role handoff contract added.
+- [x] Initial benchmark plan documented.
+- [ ] Review all skill packages for consistency, completeness, and platform compatibility.
+- [ ] Run the benchmark scenarios and publish evidence.
+- [ ] Prepare the first reviewed release.
 
 ## Status vocabulary
-
-Use these labels consistently:
-
 - **Draft** — being authored; not ready for general use.
 - **Imported** — files added, but not yet reviewed.
 - **Reviewed** — structure, documentation, provenance, and basic quality checked.
@@ -24,11 +22,10 @@ Use these labels consistently:
 - **Limited** — known constraints or failures make use case-specific.
 - **Deprecated** — superseded; retained only when useful for migration history.
 
-A skill's status should be visible in its own documentation. Never infer runtime capability from the presence of an instruction file.
+All 19 skills are currently **Draft**. Their presence in the repository does not establish runtime compatibility or effectiveness.
 
 ## Release principles
-
-1. Review source provenance and redistribution rights before publishing imported packages.
+1. Review provenance and redistribution rights before publishing imported packages.
 2. Keep platform-specific instructions explicit.
 3. Test representative tasks rather than relying on self-assessment.
 4. Record failures and limitations alongside successes.
