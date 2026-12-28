@@ -16,7 +16,7 @@ GEMFORCE is an independent, community-oriented project for making AI-assisted so
 
 ## Project status
 
-GEMFORCE is being organized. The repository foundation is in place; specialist skill packages and benchmark materials will be added after their contents, provenance, compatibility, and licensing are reviewed.
+The initial library now contains 19 authored specialist skill entry points, a skill catalog, activation guidance, a phased delivery workflow, role handoff contract, and an initial benchmark plan. All skills remain Draft until reviewed and tested.
 
 No skill is considered tested merely because its files are present. Compatibility and evaluation status will be documented per skill.
 
@@ -34,6 +34,10 @@ gemforce/
 ├── SECURITY.md
 └── README.md
 ```
+
+## Skill library
+
+Browse the [19 specialist skills](skills/README.md) and read the [activation guide](docs/SKILL-ACTIVATION-GUIDE.md) before loading skills into a Gemini workflow. Start with the smallest useful specialist set; do not activate every skill at once.
 
 ## Using a skill
 
