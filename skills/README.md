@@ -2,6 +2,10 @@
 
 GEMFORCE uses focused specialist skills rather than one giant all-purpose prompt. Each package has a `SKILL.md` entry point with machine-readable metadata, a mission, operating procedure, output contract, collaboration rules, capability boundaries, and evaluation status.
 
+## Start here
+
+New to the library? Read the [GEMFORCE User Guide](../docs/USER-GUIDE.md) for practical, phone-friendly instructions on loading skills, choosing specialists, and directing Gemini.
+
 ## Activation rule
 
 Load only the skill or small group of skills relevant to the current phase. The Project Engineering Orchestrator can coordinate the lifecycle; specialists own bounded deliverables. The Multi-Agent Swarm Orchestrator is for runtimes that genuinely support multiple workers—or for clearly labeled sequential role simulation when they do not.
