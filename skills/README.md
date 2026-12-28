@@ -42,3 +42,10 @@ Load only the skill or small group of skills relevant to the current phase. The 
 ## Package status
 
 All 19 packages in this initial library are **Draft**. They were authored directly for this repository; they are not claimed to be byte-for-byte copies of earlier archives, independently validated against Gemini's live skill loader, or runtime-tested. Review, benchmark, and compatibility work remains.
+
+
+## Maintenance
+
+- Run `python scripts/validate_skills.py` to check basic package metadata and required sections.
+- Use the [skill review checklist](../tests/SKILL-REVIEW-CHECKLIST.md) before promoting a package from Draft to Reviewed.
+- Read [platform portability requirements](../docs/PLATFORM-PORTABILITY.md) before claiming cross-platform compatibility.
